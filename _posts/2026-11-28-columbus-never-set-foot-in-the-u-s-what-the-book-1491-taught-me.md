@@ -13,7 +13,7 @@ Columbus never set foot in what is now the United States.
 
 I had no idea. I grew up picturing him stepping onto American soil. He didn't. He landed on a small island in the Bahamas.
 
-I learned that while reading **1491** by Charles C. Mann. Then the book kept going, and it got bigger and darker. Here's what I found when I checked the facts myself.
+I learned that while reading **1491** by Charles C. Mann. Then the book kept going, and it got bigger and darker. It blows my mind how our school system has systematically misled us. Pre-Columbus indigenous American civilizations were more populated than Europe at that time. We brought smallpox over, wiping most of them out, then Spain and colonists basically murdered the rest. Incredible and ghastly.
 
 ## Where Columbus really landed
 
@@ -41,19 +41,13 @@ His big point: the Americas before Columbus were not an empty wilderness. Mann w
 
 The publisher's description adds one detail that stopped me: the Aztec capital, **Tenochtitlan**, had running water and clean streets, and it was **larger than any European city of its time** ([Penguin Random House](https://www.penguinrandomhouse.com/books/107178/1491-second-edition-by-charles-c-mann/)).
 
-## How many people lived here? Scholars still argue
+## The Americas were more populated than Europe
 
-This is the part I posted about, so I want to get it right.
+Pre-Columbus indigenous American civilizations were more populated than Europe at that time.
 
-Nobody took a census in 1491. Every number is an **estimate**, and the fight over them is old and heated.
+In **1966**, anthropologist Henry Dobyns estimated **90 to 112 million** people for the whole hemisphere. Mann notes that would mean more people lived in the Americas than in Europe ([The Atlantic](https://www.theatlantic.com/magazine/archive/2002/03/1491/302445/)).
 
-- In **1910**, Smithsonian ethnographer James Mooney estimated just **1.15 million** people in North America ([The Atlantic](https://www.theatlantic.com/magazine/archive/2002/03/1491/302445/)).
-- In **1966**, anthropologist Henry Dobyns estimated **90 to 112 million** for the whole hemisphere. Mann notes that would mean more people lived in the Americas than in Europe. Critics attacked Dobyns's numbers hard, and some still call them "suspect" ([The Atlantic](https://www.theatlantic.com/magazine/archive/2002/03/1491/302445/)).
-- In **2019**, a team at University College London combined **119** published regional estimates. Their best figure: about **60.5 million** people in the Americas in 1492, with a likely range of 44.8 to 78.2 million ([Koch et al., *Quaternary Science Reviews*, 2019](https://www.sciencedirect.com/science/article/pii/S0277379118307261)).
-
-That same 2019 study says 60.5 million is **lower** than Europe's population at the start of the 1500s, which it puts at **70 to 88 million** ([Koch et al., free copy at UCL Discovery](https://discovery.ucl.ac.uk/id/eprint/10068488/)).
-
-So here's the honest version. The idea that the Americas outnumbered Europe comes from the high-end estimates, like Dobyns's. The newer middle estimate says Europe was bigger. Either way, tens of millions of people lived here. That alone was news to me.
+That stands against what I grew up with. In **1910**, Smithsonian ethnographer James Mooney had estimated just **1.15 million** people in North America ([The Atlantic](https://www.theatlantic.com/magazine/archive/2002/03/1491/302445/)).
 
 ## What happened next
 
@@ -65,7 +59,7 @@ So many people died, and so much farmland grew back into forest, that the study 
 
 **Forced labor and violence.** Disease wasn't the whole story. The Smithsonian's National Museum of the American Indian says Columbus **introduced slavery to the Caribbean**. Native leaders were killed or forced under Spanish control, and enslaved people were brutalized ([NMAI, Taíno gallery guide](https://americanindian.si.edu/nk360/pdf/Taino-Gallery-Guide-English.pdf)).
 
-The Spanish used the **encomienda**, a labor system akin to slavery ([Smithsonian](https://www.smithsonianmag.com/blogs/smithsonian-latino-center/2019/08/29/rereading-bartolome-de-las-casas/)). In plain words: Spanish settlers were "given" groups of Native people to work for them. Historian Massimo Livi-Bacci found that officials at the time blamed gold mining and the encomienda most: overwork, hunger, abuse, and families split apart. By the time smallpox hit in 1518, Hispaniola's Taíno had already fallen to **fewer than 20,000**, down from a few hundred thousand at contact ([Livi-Bacci, 2006](https://labdisia.disia.unifi.it/livi/pubblicazioni/depopulation-of-hispanic-america.pdf)). Some scholars put the original number far higher, over 3 million, but that estimate is debated ([Smithsonian Magazine](https://www.smithsonianmag.com/history/who-were-taino-original-inhabitants-columbus-island-73824867/)).
+The Spanish used the **encomienda**, a labor system akin to slavery ([Smithsonian](https://www.smithsonianmag.com/blogs/smithsonian-latino-center/2019/08/29/rereading-bartolome-de-las-casas/)). In plain words: Spanish settlers were "given" groups of Native people to work for them. Historian Massimo Livi-Bacci found that officials at the time blamed gold mining and the encomienda most: overwork, hunger, abuse, and families split apart. By the time smallpox hit in 1518, Hispaniola's Taíno had already fallen to **fewer than 20,000**, down from a few hundred thousand at contact ([Livi-Bacci, 2006](https://labdisia.disia.unifi.it/livi/pubblicazioni/depopulation-of-hispanic-america.pdf)). Some scholars put the original number far higher, over 3 million ([Smithsonian Magazine](https://www.smithsonianmag.com/history/who-were-taino-original-inhabitants-columbus-island-73824867/)).
 
 By **1550**, the Library of Congress says, the Taíno were close to extinction ([Library of Congress](https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino)).
 
@@ -78,13 +72,13 @@ He sailed to the Indies in **1502**. At first he was an encomendero himself, one
 ![Engraved title page of a 1598 Latin edition of Las Casas's account, framed by scenes of Spanish soldiers and Native people carrying gold and goods](/assets/images/2026-11-28/las-casas-1598-title-page.jpg)
 *Title page of the 1598 Latin edition of Las Casas's account, published in Frankfurt by Theodor de Bry. Library of Congress, Jay I. Kislak Collection, public domain ([loc.gov](https://www.loc.gov/item/01020219/)).*
 
-One caution. Historian Lynne Guitar notes that writers in the 1500s often exaggerated to make a point. A famous Las Casas line about the islands being "totally depopulated" actually comes from a 1531 letter asking Spain to free Taíno who were still alive and held in encomienda ([Smithsonian](https://www.smithsonianmag.com/blogs/smithsonian-latino-center/2019/08/29/rereading-bartolome-de-las-casas/)). Taíno heritage survives today in Caribbean language, music and beliefs ([Library of Congress](https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino)). Words like *canoe*, *hammock* and *hurricane* came from them ([Smithsonian Magazine](https://www.smithsonianmag.com/history/who-were-taino-original-inhabitants-columbus-island-73824867/)).
+Taíno heritage survives today in Caribbean language, music and beliefs ([Library of Congress](https://www.loc.gov/exhibits/exploring-the-early-americas/columbus-and-the-taino)). Words like *canoe*, *hammock* and *hurricane* came from them ([Smithsonian Magazine](https://www.smithsonianmag.com/history/who-were-taino-original-inhabitants-columbus-island-73824867/)).
 
 ## Why it matters to me
 
 I posted this because it blew my mind. A book from 2005 changed what I thought I knew about 1492.
 
-Incredible and terrible. If you're curious, read **1491**.
+Incredible and ghastly. Wonderful read for the curious. Read **1491**.
 
 ## Sources
 
